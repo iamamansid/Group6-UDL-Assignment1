@@ -1,0 +1,48 @@
+{
+  "dataset": "MNIST (Keras)",
+  "train_size": 50000,
+  "test_size": 10000,
+  "latent_dim": 28,
+  "epochs": 20,
+  "batch_size": 128,
+  "optimizer": "adam",
+  "loss": "mse",
+  "training_seconds": 990.0,
+  "final_train_loss_mse": 0.00375,
+  "final_val_loss_mse": 0.00397,
+  "mean_psnr_db_10_reconstructions": 26.02,
+  "psnr_per_image_db": [
+    26.86,
+    26.3,
+    22.15,
+    24.71,
+    30.96,
+    23.82,
+    23.87,
+    27.8,
+    28.3,
+    25.45
+  ],
+  "reconstruction_test_indices": [
+    859,
+    7733,
+    891,
+    6541,
+    4386,
+    4327,
+    6972,
+    941,
+    2014,
+    8582
+  ],
+  "cv5_accuracy_mean": 0.9267,
+  "cv5_accuracy_std": 0.0029,
+  "cv5_accuracy_folds": [
+    0.9294,
+    0.926,
+    0.9307,
+    0.924,
+    0.9236
+  ],
+  "test_accuracy_latent_logreg": 0.9381
+}
