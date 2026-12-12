@@ -1,0 +1,53 @@
+{
+  "dataset": "CIFAR-10 (Keras), grayscale, 28x28",
+  "train_size": 50000,
+  "test_size": 10000,
+  "latent_dim": 28,
+  "epochs": 20,
+  "batch_size": 128,
+  "optimizer": "adam",
+  "loss": "mse",
+  "training_seconds": 674.7,
+  "final_train_loss_mse": 0.00779,
+  "final_val_loss_mse": 0.00794,
+  "mean_psnr_db_10_reconstructions": 21.37,
+  "psnr_per_image_db": [
+    22.88,
+    25.28,
+    18.23,
+    22.27,
+    19.76,
+    17.23,
+    21.14,
+    22.0,
+    23.68,
+    21.22
+  ],
+  "reconstruction_test_indices": [
+    859,
+    7733,
+    891,
+    6541,
+    4386,
+    4327,
+    6972,
+    941,
+    2014,
+    8582
+  ],
+  "mean_psnr_db_all_test_images": 21.7,
+  "cv5_accuracy_mean": 0.2963,
+  "cv5_accuracy_std": 0.0049,
+  "cv5_accuracy_folds": [
+    0.3029,
+    0.2911,
+    0.3004,
+    0.2907,
+    0.2962
+  ],
+  "test_accuracy_latent_logreg": 0.2987,
+  "stratified_cv5_train_accuracy_mean": 0.2981,
+  "stratified_cv5_test_accuracy_mean": 0.2955,
+  "stratified_cv5_test_accuracy_std": 0.0063,
+  "heldout_test_accuracy_scaled_logreg": 0.2986
+}
